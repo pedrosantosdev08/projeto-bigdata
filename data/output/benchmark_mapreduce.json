@@ -1,0 +1,8 @@
+{
+  "registros": 674784,
+  "job_referencia": "gasto_por_categoria",
+  "tempo_sequencial_s": 0.2091,
+  "tempo_paralelo_s": 2.7215,
+  "num_processos": 4,
+  "speedup": 0.08
+}

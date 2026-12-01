@@ -1,0 +1,63 @@
+{
+  "arquivos_processados": [
+    "Ano-2023.csv",
+    "Ano-2024.csv",
+    "Ano-2025.csv"
+  ],
+  "chunksize_utilizado": 50000,
+  "linhas_brutas_totais": 674785,
+  "descartadas_sem_valor_ou_categoria": 0,
+  "nulos_uf_preenchidos": 2695,
+  "nulos_partido_preenchidos": 2695,
+  "nulos_fornecedor_preenchidos": 1,
+  "duplicados_exatos_removidos": 1,
+  "linhas_limpas_finais": 674784,
+  "taxa_retencao_pct": 100.0,
+  "iqr_stats": {
+    "q1": 103.0,
+    "q3": 1094.68,
+    "iqr": 991.68,
+    "limite_superior_iqr": 2582.2
+  },
+  "pct_nulos_brutos": {
+    "nome_parlamentar": 0.0,
+    "uf": 0.399,
+    "partido": 0.399,
+    "mes": 0.0,
+    "ano": 0.0,
+    "categoria": 0.0,
+    "fornecedor": 0.0,
+    "cnpj_cpf": 0.0,
+    "numero_documento": 0.365,
+    "data_emissao": 3.844,
+    "valor_documento": 0.0,
+    "valor_glosa": 0.362,
+    "valor_liquido": 0.0,
+    "parcela": 0.0,
+    "id_documento": 0.0
+  },
+  "pct_nulos_limpos": {
+    "nome_parlamentar": 0.0,
+    "uf": 0.0,
+    "partido": 0.0,
+    "mes": 0.0,
+    "ano": 0.0,
+    "categoria": 0.0,
+    "fornecedor": 0.0,
+    "cnpj_cpf": 0.0,
+    "numero_documento": 0.0,
+    "data_emissao": 3.844,
+    "valor_documento": 0.0,
+    "valor_glosa": 0.0,
+    "valor_liquido": 0.0,
+    "parcela": 0.0,
+    "id_documento": 0.0
+  },
+  "registros_sinalizados": {
+    "flag_estorno": 29919,
+    "flag_valor_zero": 214,
+    "flag_data_ausente": 25938,
+    "flag_data_fora_competencia": 3438,
+    "flag_outlier_iqr": 65995
+  }
+}
