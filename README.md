@@ -49,7 +49,7 @@ Objetivos específicos:
 ### 1. Clonar o repositório e criar o ambiente virtual
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/pedrosantosdev08/projeto-bigdata.git
 cd projeto-bigdata
 python3 -m venv .venv
 source .venv/bin/activate
