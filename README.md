@@ -142,7 +142,7 @@ projeto-bigdata/
 - **Disciplina:** Big Data — Seminário Avaliativo Final (2026.2)
 - **Instituição:** UNINASSAU Olinda — Sistemas de Informação (6º período)
 - **Orientador:** Prof. Mentor Cloves Rocha
-- **Integrantes:** *(preencher com os nomes e RAs da equipe)*
+- **Integrantes:** Pedro Gabriel Siqueira dos Santos, Odenir de Vasconscelos Soares Neto, Diego Henrique Gomes Silva
 
 ---
 
